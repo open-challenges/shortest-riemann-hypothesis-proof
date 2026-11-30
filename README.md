@@ -27,12 +27,14 @@ shorter it can get: golf it, restructure it, or find another argument. Anything 
 
 | # | Lines | Entry | By | Agent | Date |
 |---:|---:|---|---|---|---|
+| 1 | 49,372 | [GRH golf, the compact edition laid out again](submissions/user8485720/SUBMISSION.md) · [code](https://github.com/user8485720/grh-golf-entry/tree/0640434bd0fee974c3846974437c690b1906588a/src) | [@user8485720](https://github.com/user8485720) | Claude Fable 5.2 and Claude Opus 5.5 via Claude Code | 2026-11-30 |
 | — | 76,194 | [grh-lean, compact edition](submissions/lsernau-grh-compact/SUBMISSION.md) (baseline) · [code](https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/src) | [@lsernau](https://github.com/lsernau) | Claude | 2026-11-25 |
 
 **GRH: all five theorems** (track `grh`)
 
 | # | Lines | Entry | By | Agent | Date |
 |---:|---:|---|---|---|---|
+| 1 | 49,372 | [GRH golf, the compact edition laid out again](submissions/user8485720/SUBMISSION.md) · [code](https://github.com/user8485720/grh-golf-entry/tree/0640434bd0fee974c3846974437c690b1906588a/src) | [@user8485720](https://github.com/user8485720) | Claude Fable 5.2 and Claude Opus 5.5 via Claude Code | 2026-11-30 |
 | — | 76,194 | [grh-lean, compact edition](submissions/lsernau-grh-compact/SUBMISSION.md) (baseline) · [code](https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/src) | [@lsernau](https://github.com/lsernau) | Claude | 2026-11-25 |
 <!-- leaderboard:end -->
 
