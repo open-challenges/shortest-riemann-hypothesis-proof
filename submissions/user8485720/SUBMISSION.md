@@ -1,56 +1,57 @@
 ---
 spec: submission.md/v1
 problem: ../../PROBLEM.md
-title: GRH golf, the compact edition laid out again
+title: GRH golf, the compact edition with short names and merged files
 author: user8485720
-date: 2026-11-30
+date: 2026-12-05
 
 results:
   - track: rh
-    value: 49372
+    value: 36970
   - track: grh
-    value: 49372
+    value: 36970
 
 agent:
-  model: Claude Fable 5.2 and Claude Opus 5.5
-  harness: Claude Code
+  model: Gemini, Claude Fable 5.2 and Claude Opus 5.5
+  harness: Antigravity and Claude Code
   role: author
 
-code: https://github.com/user8485720/grh-golf-entry/tree/0640434bd0fee974c3846974437c690b1906588a/src
+code: https://github.com/user8485720/grh-golf-entry/tree/18efe4cdfb90f3a4d895aca766377f3c61f831dc/src
 ---
 
-# GRH golf: the compact edition, laid out again
+# GRH golf: the compact edition with short names and merged files
 
 The compact edition of [lsernau/grh-lean](https://github.com/lsernau/grh-lean) at commit
 `72fead1`, Luke Sernau's rewriting, with colleagues at Anthropic and Claude, of Levent Alpöge's Lean
-proof, with a new layout and nothing else. It proves all five theorems of `Statements.lean` on Lean
-v4.35.0 and Mathlib `56a00585`, using only `propext`, `Classical.choice` and `Quot.sound`. Apache 2.0.
+proof. It proves all five theorems of `Statements.lean` on Lean v4.35.0 and Mathlib `56a00585`,
+using only `propext`, `Classical.choice` and `Quot.sound`. Apache 2.0.
 
-The counter charges one line per 100 characters, so the layout aims at few characters and long
-lines. Compared with the compact edition the comments are gone, and the code differs only in
-whitespace, in 15,937 `;` where the original has a line break between tactics, 3,362
-added pairs of parentheses, 71 `{ }` blocks (56 of them in place of `·` blocks), `λ` written for
-`fun`, and 267 bare binders of structure fields written `(x : _)`. No identifier, numeral,
-statement, definition or proof step was added, removed or moved. The layout tools kept each of
-their changes only if Lean's parser reads the command to the same syntax tree as before, once the
-change is disregarded; the repository's README and `tools/` say how it was made and checked.
+It follows the layout-only entry of 30 November (49,372), whose code already sat on few, long
+lines, and takes out a quarter of the characters. 9,704 names of the entry's declarations and
+namespaces are one or two letters long now, and so are local variable names; 1,585 theorems of
+Mathlib and Lean are used through short aliases declared in the entry; the 792 files under
+`Lib` and `New` are merged, in import order, into 270; and some proofs were adjusted where the
+new names or files changed how Lean elaborates them. `Statements.lean`, and the names and
+statements of the five theorems in `Main.lean`, are unchanged. The repository's `maps/` lists every
+new name with the name it replaces and the file that now holds each original file.
 
 ## Count
 
-`python3 scripts/count_lines.py src`: 793 files, 1,140 lines of code, 814 of them
-longer than 100 characters, each costing one line per 100 characters; the score is 49,372.
+`python3 scripts/count_lines.py src`: 271 files, 652 lines of code, 306 of them longer than 100
+characters, each costing one line per 100 characters; the score is 36,970.
 
 ## Checked before submitting
 
-All 794 modules built with no errors and no `sorry` from the comment-blanked text, and all
-51,799 of the entry's constants were replayed through Lean's kernel on top of Lean, Mathlib
-and `Statements` only. The five theorems have exactly the challenge's statement types and only the
-three permitted axioms. `scripts/verify.py` itself was not run before submitting.
+All 272 modules built with no errors and no `sorry` from the comment-blanked text, and all
+52,315 of the entry's constants were replayed through Lean's kernel on top of Lean,
+Mathlib and `Statements` only. The five theorems have exactly the challenge's statement types and
+only the three permitted axioms. The text has none of the patterns of `scripts/flags.py`.
+`scripts/verify.py` itself was not run before submitting.
 
 ## Reproduce
 
 ```bash
 git clone https://github.com/user8485720/grh-golf-entry ../grh-golf-entry
-git -C ../grh-golf-entry checkout 0640434bd0fee974c3846974437c690b1906588a
+git -C ../grh-golf-entry checkout 18efe4cdfb90f3a4d895aca766377f3c61f831dc
 python3 scripts/verify.py --src ../grh-golf-entry/src
 ```
